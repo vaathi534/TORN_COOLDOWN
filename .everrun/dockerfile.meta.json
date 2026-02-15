@@ -1,0 +1,8 @@
+{
+  "generator": "everrun",
+  "generator_version": "1.0",
+  "framework": "express",
+  "template": "express_auto",
+  "contract_id": null,
+  "base_image": "python:3.11.7-slim"
+}
